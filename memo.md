@@ -1,7 +1,7 @@
 # Memo Teardown — Notion
 
 **Nhóm:** Notion Teardown (2 người)  
-**Thành viên:** Nguyễn Trung Đức - 2A202601750 · Nguyễn Thị Thu Trang - 2A202601643  
+**Thành viên:** Nguyễn Trung Đức - 2A202601750 · Nguyễn Thị Thu Trang - 2A202601634 
 
 **Vì sao chọn sản phẩm này:** Notion có AI nằm ngay trong tài liệu, cơ sở dữ liệu, tìm kiếm và luồng công việc chứ không chỉ là chatbot độc lập. Lịch sử công khai đủ dài để quan sát cách sản phẩm đi từ bộ công cụ linh hoạt sang “AI workspace” có khả năng hành động.
 
